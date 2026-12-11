@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Research Proposal](https://img.shields.io/badge/Research-Proposal-blue)](moussa_fp_research.pdf)
 
-**Author:** Abdulrahman Moussa  
+**Author:** Talib
 **Affiliation:** Department of Biochemistry
 **Contact:** talibmoussa23@gmail.com  
 
